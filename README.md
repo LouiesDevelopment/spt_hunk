@@ -22,5 +22,5 @@ HUNK has arrived in Tarkov, and he hasn't come alone. A new boss leads three Umb
 - WTT-Artem
 - WTT-Armory
 
-## Instal
+## Install
 Drag the contents of the download into your SPT folder.
